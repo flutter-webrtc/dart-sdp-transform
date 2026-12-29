@@ -142,7 +142,7 @@ List<String> parsePayloads(str) {
 
 List<dynamic> parseRemoteCandidates(String str) {
   var candidates = [];
-  List<String> parts = [];
+  List<dynamic> parts = [];
   str.split(' ').forEach((dynamic v) {
     dynamic value = toIntIfInt(v);
     if (value != null) {
