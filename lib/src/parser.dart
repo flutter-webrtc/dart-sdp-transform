@@ -89,6 +89,8 @@ Map<String, dynamic> parse(String sdp) {
             } else {
               print("trying to add null key");
             }
+            // the catch-all for unknown `a=` lines also records them as invalid.
+            if (obj['push'] == null) return;
             continue;
           }
 

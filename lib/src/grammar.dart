@@ -23,7 +23,7 @@ var grammar = {
   ],
   // default parsing of these only (though some of these feel outdated)
   's': [
-    {'name': 'name', 'reg': r'^(\S*)'}
+    {'name': 'name'}
   ],
   'i': [
     {'name': 'description'}
