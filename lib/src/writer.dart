@@ -84,7 +84,7 @@ String write(Map<String, dynamic> session, Map<String, dynamic>? opts) {
     }
   });
 
-  var outerOrder = opts['souterOrder'] ?? defaultOuterOrder;
+  var outerOrder = opts['outerOrder'] ?? defaultOuterOrder;
   var innerOrder = opts['innerOrder'] ?? defaultInnerOrder;
   var sdp = [];
 
