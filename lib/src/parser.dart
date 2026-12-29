@@ -69,8 +69,9 @@ Map<String, dynamic> parse(String sdp) {
       session; // points at where properties go under (one of the above)
 
   // parse lines we understand
+  final validLine = RegExp(r'^[a-z]=');
   LineSplitter().convert(sdp).forEach((l) {
-    if (l != '') {
+    if (validLine.hasMatch(l)) {
       var type = l[0];
       var content = l.substring(2);
       if (type == 'm') {
